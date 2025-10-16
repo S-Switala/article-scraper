@@ -1,0 +1,19 @@
+# Domyślnie trzymaj LF w repo
+* text=auto eol=lf
+
+# Skrypty Windows mogą używać CRLF
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+*.ps1   text eol=crlf
+
+# Skrypty Unix
+*.sh    text eol=lf
+
+# Pliki binarne
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.woff binary
+*.woff2 binary

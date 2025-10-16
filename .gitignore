@@ -1,21 +1,21 @@
-# venv / Python
-.venv/
+# Python
 __pycache__/
 *.py[cod]
-*.pyo
-*.pyd
-*.pytest_cache/
 *.egg-info/
-.eggs/
+.venv/
+env/
+venv/
+.env
 
 # Django
 db.sqlite3
 media/
 staticfiles/
 
-# Env / IDE
-.env
-.env.*
+# IDE / OS
 .vscode/
 .idea/
 .DS_Store
+
+# Playwright (pobrane przeglądarki lokalne)
+playwright/.cache/
